@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <dimen name="inspo_screen_horizontal">24dp</dimen>
+
+    <dimen name="inspo_nav_top">8dp</dimen>
+    <dimen name="inspo_nav_height">44dp</dimen>
+    <dimen name="inspo_back_width">30dp</dimen>
+    <dimen name="inspo_icon_touch_size">40dp</dimen>
+    <dimen name="inspo_icon_padding">8dp</dimen>
+    <dimen name="inspo_icon_gap">12dp</dimen>
+
+    <dimen name="inspo_title_top">10dp</dimen>
+    <dimen name="inspo_title_size">30sp</dimen>
+    <dimen name="inspo_subtitle_top">3dp</dimen>
+    <dimen name="inspo_subtitle_size">14sp</dimen>
+
+    <dimen name="inspo_category_horizontal">20dp</dimen>
+    <dimen name="inspo_category_top">14dp</dimen>
+    <dimen name="inspo_chip_height">40dp</dimen>
+    <dimen name="inspo_chip_min_width">0dp</dimen>
+    <dimen name="inspo_chip_padding">12dp</dimen>
+    <dimen name="inspo_chip_text_size">12sp</dimen>
+    <dimen name="inspo_chip_gap">7dp</dimen>
+
+    <dimen name="inspo_grid_horizontal">26dp</dimen>
+    <dimen name="inspo_grid_top">12dp</dimen>
+    <dimen name="inspo_grid_bottom">8dp</dimen>
+    <dimen name="inspo_image_gap">5dp</dimen>
+    <dimen name="inspo_row_gap">7dp</dimen>
+    <dimen name="inspo_photo_height">150dp</dimen>
+
+    <dimen name="inspo_notification_width">260dp</dimen>
+    <dimen name="inspo_notification_height">52dp</dimen>
+    <dimen name="inspo_notification_bottom">10dp</dimen>
+    <dimen name="inspo_notification_padding">16dp</dimen>
+    <dimen name="inspo_notification_icon">24dp</dimen>
+    <dimen name="inspo_notification_text_gap">10dp</dimen>
+    <dimen name="inspo_notification_text">15sp</dimen>
+    <dimen name="inspo_notification_elevation">8dp</dimen>
+
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <resources>
+
+        <!-- Screen -->
+        <dimen name="screen_zero">0dp</dimen>
+
+        <!-- Background Image -->
+        <dimen name="nail_image_height">0dp</dimen>
+
+        <!-- Studio Title -->
+        <dimen name="studio_title_top">48dp</dimen>
+        <dimen name="studio_title_size">27sp</dimen>
+
+        <!-- Beauty Studio -->
+        <dimen name="beauty_studio_size">15sp</dimen>
+        <dimen name="beauty_studio_bottom">20dp</dimen>
+
+        <!-- Main Service Card -->
+        <dimen name="service_card_height">300dp</dimen>
+        <dimen name="service_card_margin_horizontal">16dp</dimen>
+        <dimen name="service_card_margin_bottom">18dp</dimen>
+        <dimen name="service_card_radius">28dp</dimen>
+        <dimen name="service_card_elevation">8dp</dimen>
+
+        <!-- Manicure Image -->
+        <dimen name="manicure_image_width">100dp</dimen>
+        <dimen name="manicure_image_height">145dp</dimen>
+        <dimen name="manicure_image_start">14dp</dimen>
+        <dimen name="manicure_image_top">22dp</dimen>
+        <dimen name="manicure_image_radius">22dp</dimen>
+
+        <!-- Service Name -->
+        <dimen name="service_name_start">14dp</dimen>
+        <dimen name="service_name_end">10dp</dimen>
+        <dimen name="service_name_top">28dp</dimen>
+        <dimen name="service_name_size">23sp</dimen>
+
+        <!-- Patterns -->
+        <dimen name="patterns_start">14dp</dimen>
+        <dimen name="patterns_end">10dp</dimen>
+        <dimen name="patterns_top">5dp</dimen>
+        <dimen name="patterns_size">14sp</dimen>
+
+        <!-- Stylist Image -->
+        <dimen name="stylist_image_size">64dp</dimen>
+        <dimen name="stylist_image_start">14dp</dimen>
+        <dimen name="stylist_image_top">16dp</dimen>
+        <dimen name="stylist_image_radius">32dp</dimen>
+
+        <!-- Stylist Name -->
+        <dimen name="stylist_name_start">10dp</dimen>
+        <dimen name="stylist_name_end">8dp</dimen>
+        <dimen name="stylist_name_size">15sp</dimen>
+
+        <!-- Payment Card -->
+        <dimen name="pay_card_height">44dp</dimen>
+        <dimen name="pay_card_start">40dp</dimen>
+        <dimen name="pay_card_end">40dp</dimen>
+        <dimen name="pay_card_bottom">18dp</dimen>
+        <dimen name="pay_card_radius">24dp</dimen>
+        <dimen name="pay_text_size">18sp</dimen>
+
+    </resources>
+
+
+</resources>

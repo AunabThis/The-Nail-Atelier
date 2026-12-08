@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <color name="cardview_light_background">#FFFFFF</color>
+
+    <color name="inspo_background">#F5EADF</color>
+    <color name="inspo_text">#080706</color>
+
+        <!-- Nail Atelier Theme -->
+        <color name="nail_background">#FFFFFF</color>
+        <color name="nail_card_background">#FFFFFF</color>
+        <color name="nail_primary">#4C020F</color>
+        <color name="nail_secondary">#8B5E5E</color>
+        <color name="nail_beige">#F5EADF</color>
+        <color name="nail_text">#292020</color>
+        <color name="nail_subtext">#817575</color>
+
+        <!-- Existing Inspo Resources -->
+        <color name="inspo_white">#FFFFFF</color>
+        <color name="inspo_chip_border">#D8C9B8</color>
+
+    </resources>
+
+
+

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Category Chip Style -->
+    <style name="InspoCategory">
+
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">@dimen/inspo_chip_height</item>
+
+        <item name="android:minWidth">@dimen/inspo_chip_min_width</item>
+
+        <item name="android:background">@drawable/bg_inspo_chip</item>
+
+        <item name="android:gravity">center</item>
+
+        <item name="android:paddingStart">@dimen/inspo_chip_padding</item>
+        <item name="android:paddingEnd">@dimen/inspo_chip_padding</item>
+
+        <item name="android:textColor">@color/inspo_text</item>
+        <item name="android:textSize">@dimen/inspo_chip_text_size</item>
+
+        <item name="android:elevation">3dp</item>
+
+        <item name="android:clickable">true</item>
+        <item name="android:focusable">true</item>
+
+    </style>
+
+
+    <!-- Nail Photo Style -->
+    <style name="InspoPhoto">
+
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/inspo_photo_height</item>
+
+        <item name="android:scaleType">centerCrop</item>
+
+    </style>
+
+
+    <!-- Notification Style -->
+    <style name="InspoNotification">
+
+        <item name="android:background">@drawable/bg_inspo</item>
+        <item name="android:elevation">@dimen/inspo_notification_elevation</item>
+        <item name="android:gravity">center</item>
+
+    </style>
+
+</resources>

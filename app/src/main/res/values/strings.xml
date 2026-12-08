@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Navigation -->
+    <string name="app_name">The NAil Atelier</string>
+    <string name="inspo_back">Go back</string>
+    <string name="inspo_search">Search</string>
+    <string name="inspo_favorite">Favorites</string>
+
+    <!-- Screen Heading -->
+    <string name="inspo_title">Add Inspo</string>
+    <string name="inspo_subtitle">Your references for stylist</string>
+
+    <!-- Categories -->
+    <string name="inspo_autumn">Autumn</string>
+    <string name="inspo_almond">Almond Shape</string>
+    <string name="inspo_trending">Trending</string>
+
+    <!-- Images -->
+    <string name="inspo_photo_description">Nail art inspiration</string>
+
+    <!-- Bottom Notification -->
+    <string name="inspo_added">Added to collection</string>
+    <string name="inspo_added_count">Added 13 Pics</string>
+
+        <string name="studio_title">The Nail Atelier</string>
+        <string name="beauty_studio">Beauty Studio</string>
+
+        <string name="manicure_title">Manicure 3D</string>
+        <string name="manicure_patterns">+ mini patterns</string>
+
+        <string name="stylist_name">Stylist: Emily Richard</string>
+
+        <string name="payment_text">Pay $70.88</string>
+
+
+
+</resources>

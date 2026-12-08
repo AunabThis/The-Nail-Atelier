@@ -1,0 +1,286 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/inspo_background"
+    tools:context=".MainActivity">
+
+    <!-- TOP NAVIGATION -->
+    <LinearLayout
+        android:id="@+id/topNavigation"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/inspo_nav_height"
+        android:layout_marginStart="@dimen/inspo_screen_horizontal"
+        android:layout_marginEnd="@dimen/inspo_screen_horizontal"
+        android:layout_marginTop="@dimen/inspo_nav_top"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="@dimen/inspo_back_width"
+            android:layout_height="@dimen/inspo_icon_touch_size"
+            android:src="@drawable/left"
+            android:scaleType="fitCenter"
+            android:contentDescription="@string/inspo_back"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <View
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1"/>
+
+        <ImageView
+            android:id="@+id/btnSearch"
+            android:layout_width="@dimen/inspo_icon_touch_size"
+            android:layout_height="@dimen/inspo_icon_touch_size"
+            android:src="@drawable/magnifying_glass"
+            android:scaleType="centerInside"
+            android:padding="@dimen/inspo_icon_padding"
+            android:contentDescription="@string/inspo_search"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <ImageView
+            android:id="@+id/btnFavorite"
+            android:layout_width="@dimen/inspo_icon_touch_size"
+            android:layout_height="@dimen/inspo_icon_touch_size"
+            android:layout_marginStart="@dimen/inspo_icon_gap"
+            android:src="@drawable/favourite"
+            android:scaleType="centerInside"
+            android:padding="@dimen/inspo_icon_padding"
+            android:contentDescription="@string/inspo_favorite"
+            android:clickable="true"
+            android:focusable="true"/>
+
+    </LinearLayout>
+
+    <!-- MAIN HEADING -->
+    <TextView
+        android:id="@+id/tvInspoTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/inspo_screen_horizontal"
+        android:layout_marginEnd="@dimen/inspo_screen_horizontal"
+        android:layout_marginTop="@dimen/inspo_title_top"
+        android:text="@string/inspo_title"
+        android:textColor="@color/inspo_text"
+        android:textSize="@dimen/inspo_title_size"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/topNavigation"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- SUBTITLE -->
+    <TextView
+        android:id="@+id/tvInspoSubtitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="@dimen/inspo_screen_horizontal"
+        android:layout_marginEnd="@dimen/inspo_screen_horizontal"
+        android:layout_marginTop="@dimen/inspo_subtitle_top"
+        android:text="@string/inspo_subtitle"
+        android:textColor="@color/inspo_text"
+        android:textSize="@dimen/inspo_subtitle_size"
+        app:layout_constraintTop_toBottomOf="@id/tvInspoTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- CATEGORY CHIPS -->
+    <LinearLayout
+        android:id="@+id/categoryLayout"
+        android:layout_width="0dp"
+        android:layout_height="@dimen/inspo_chip_height"
+        android:layout_marginStart="@dimen/inspo_category_horizontal"
+        android:layout_marginEnd="@dimen/inspo_category_horizontal"
+        android:layout_marginTop="@dimen/inspo_category_top"
+        android:orientation="horizontal"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/tvInspoSubtitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/chipAutumn"
+            style="@style/InspoCategory"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:minWidth="0dp"
+            android:text="@string/inspo_autumn"
+            android:textSize="@dimen/inspo_chip_text_size"/>
+
+        <TextView
+            android:id="@+id/chipAlmond"
+            style="@style/InspoCategory"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/inspo_chip_gap"
+            android:minWidth="0dp"
+            android:text="@string/inspo_almond"
+            android:textSize="@dimen/inspo_chip_text_size"/>
+
+        <TextView
+            android:id="@+id/chipTrending"
+            style="@style/InspoCategory"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginStart="@dimen/inspo_chip_gap"
+            android:minWidth="0dp"
+            android:text="@string/inspo_trending"
+            android:textSize="@dimen/inspo_chip_text_size"/>
+
+    </LinearLayout>
+
+    <!-- IMAGE GRID -->
+    <LinearLayout
+        android:id="@+id/inspoPhotoGrid"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="@dimen/inspo_grid_horizontal"
+        android:layout_marginEnd="@dimen/inspo_grid_horizontal"
+        android:layout_marginTop="@dimen/inspo_grid_top"
+        android:layout_marginBottom="@dimen/inspo_grid_bottom"
+        android:orientation="vertical"
+        android:weightSum="3"
+        app:layout_constraintTop_toBottomOf="@id/categoryLayout"
+        app:layout_constraintBottom_toTopOf="@id/layoutAddedNotification"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <!-- ROW 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/inspoImage1"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginEnd="@dimen/inspo_image_gap"
+                android:src="@drawable/inspo_1"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/inspo_photo_description"/>
+
+            <ImageView
+                android:id="@+id/inspoImage2"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginStart="@dimen/inspo_image_gap"
+                android:src="@drawable/inspo_2"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/inspo_photo_description"/>
+
+        </LinearLayout>
+
+        <!-- ROW 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="@dimen/inspo_row_gap"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/inspoImage3"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginEnd="@dimen/inspo_image_gap"
+                android:src="@drawable/inspo3"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/inspo_photo_description"/>
+
+            <ImageView
+                android:id="@+id/inspoImage4"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginStart="@dimen/inspo_image_gap"
+                android:src="@drawable/inspo_4"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/inspo_photo_description"/>
+
+        </LinearLayout>
+
+        <!-- ROW 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="@dimen/inspo_row_gap"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/inspoImage5"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginEnd="@dimen/inspo_image_gap"
+                android:src="@drawable/inspo_5"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/inspo_photo_description"/>
+
+            <ImageView
+                android:id="@+id/inspoImage6"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_weight="1"
+                android:layout_marginStart="@dimen/inspo_image_gap"
+                android:src="@drawable/inspo_6"
+                android:scaleType="centerCrop"
+                android:contentDescription="@string/inspo_photo_description"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <!-- BOTTOM NOTIFICATION -->
+    <LinearLayout
+        android:id="@+id/layoutAddedNotification"
+        android:layout_width="@dimen/inspo_notification_width"
+        android:layout_height="@dimen/inspo_notification_height"
+        android:layout_marginBottom="@dimen/inspo_notification_bottom"
+        android:background="@drawable/bg_inspo"
+        android:elevation="8dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/inspo_notification_padding"
+        android:paddingEnd="@dimen/inspo_notification_padding"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <ImageView
+            android:layout_width="@dimen/inspo_notification_icon"
+            android:layout_height="@dimen/inspo_notification_icon"
+            android:src="@drawable/gift_box"
+            android:scaleType="fitCenter"
+            android:contentDescription="@string/inspo_added"/>
+
+        <TextView
+            android:id="@+id/tvAddedCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/inspo_notification_text_gap"
+            android:text="@string/inspo_added_count"
+            android:textColor="@color/inspo_text"
+            android:textSize="@dimen/inspo_notification_text"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>
